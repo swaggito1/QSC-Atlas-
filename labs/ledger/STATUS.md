@@ -1,6 +1,6 @@
 # Lab trust ledger: status
 
-Written by `scripts/lab/ledger-report.mjs` on 2026-11-01. The rules are in `labs/context/04-trust-ledger.md`; the tiers in `labs/config/autonomy.yaml`. Triage model: `claude-opus-5-5`, pinned since 2026-09-30.
+Written by `scripts/lab/ledger-report.mjs` on 2026-12-01. The rules are in `labs/context/04-trust-ledger.md`; the tiers in `labs/config/autonomy.yaml`. Triage model: `claude-opus-5-5`, pinned since 2026-09-30.
 
 The ledger is still empty: no lab-watch pull request has closed yet.
 
@@ -31,13 +31,13 @@ None.
 
 ## Watch pipeline
 
-Last watch run: 2026-10-26, 6 day(s) ago.
+Last watch run: 2026-11-30, 1 day(s) ago.
 
 No source has failed more than two runs in a row.
 
 ## Canonical data
 
-The last commit touching `data/results/` or `data/profiles/` is dated 2026-10-08.
+The last commit touching `data/results/` or `data/profiles/` is dated 2026-10-08, 54 days ago. The lab tools read these files at build time, so commit and push the scraper's output (or pull Notion corrections back with `scripts/export-profiles.mjs`) to keep them current.
 
 ## Error rates
 
