@@ -1,109 +1,43 @@
 ===================================================================
---- a/data/lab/watch/snapshots/gri-publications.txt	2026-11-16T13:36:45.110Z
-+++ b/data/lab/watch/snapshots/gri-publications.txt	2026-11-30T16:52:38.494Z
-@@ -1,71 +1,71 @@
+--- a/data/lab/watch/snapshots/gri-publications.txt	2026-11-30T16:52:38.494Z
++++ b/data/lab/watch/snapshots/gri-publications.txt	2026-12-14T22:31:23.000Z
+@@ -1,3 +1,19 @@
++Cyber Risks, Risk Management, Technology Innovations, Artificial Intelligence
++
++December 8, 2026
++
++Quantum Briefing: Governments and AI Companies Urge Organizations to Accelerate Post-Quantum Cryptography
++
++Read More <https://globalriskinstitute.org/publication/quantum-briefing-governments-and-ai-companies-urge-organizations-to-accelerate-post-quantum-cryptography/>
++
++Financial Risks, Artificial Intelligence, Cyber Risks
++
++December 8, 2026
++
++Artificial Intelligence and Robotics: Strategic Risks and Opportunities for Financial Institutions
++
++Read More <https://globalriskinstitute.org/publication/artificial-intelligence-and-robotics-strategic-risks-and-opportunities-for-financial-institutions/>
++
+ Financial Risks, Macroeconomic Risks, Risk Management
+ 
+ November 30, 2026
+@@ -53,19 +69,3 @@
+ Quantum Briefing: Quantum Investments and AI Advances Reinforce the Need for Quantum Safe Readiness
+ 
+ Read More <https://globalriskinstitute.org/publication/quantum-briefing-quantum-investments-and-ai-advances-reinforce-the-need-for-quantum-safe-readiness/>
+-
 -Macroeconomic Risks, Financial Risks, Geopolitical Risks
-+Financial Risks, Macroeconomic Risks, Risk Management
- 
--November 13, 2026
-+November 30, 2026
- 
--Federal Budget 2026: Enhancing Financial Services Sector Resilience
-+Canada’s Arctic Economy: Opportunities and Risks
- 
--Read More <https://globalriskinstitute.org/publication/federal-budget-2026-enhancing-financial-services-sector-resilience/>
-+Read More <https://globalriskinstitute.org/publication/canadas-arctic-economy-opportunities-and-risks/>
- 
--Macroeconomic Risks, Financial Risks, Geopolitical Risks
-+Financial Risks, Geopolitical Risks, Climate Risks
- 
--November 13, 2026
-+November 23, 2026
- 
--Federal Budget 2026: Macroeconomic Risks and Uncertainties
-+Federal Budget 2026: Financing Canada’s Cleaner and More Competitive Economy
- 
--Read More <https://globalriskinstitute.org/publication/federal-budget-2026-macroeconomic-risks-and-uncertainties/>
-+Read More <https://globalriskinstitute.org/publication/federal-budget-2026-financing-canadas-cleaner-and-more-competitive-economy/>
- 
--Cyber Risks, Risk Management, Technology Innovations
-+Macroeconomic Risks, Financial Risks, Geopolitical Risks
- 
--November 12, 2026
-+November 23, 2026
- 
--Quantum Briefing: Quantum Investments and AI Advances Reinforce the Need for Quantum Safe Readiness
-+Federal Budget 2026: New Trade and Industrial Strategy
- 
--Read More <https://globalriskinstitute.org/publication/quantum-briefing-quantum-investments-and-ai-advances-reinforce-the-need-for-quantum-safe-readiness/>
-+Read More <https://globalriskinstitute.org/publication/federal-budget-2026-new-trade-and-industrial-strategy/>
- 
- Macroeconomic Risks, Financial Risks, Geopolitical Risks
- 
+-
 -November 10, 2026
-+November 23, 2026
- 
+-
 -Federal Budget 2026: Navigating Economic Uncertainty, Fiscal Pressures, and Productivity Challenges
-+Federal Budget 2026: Fiscal Pressures, Debt Levels and Creditworthiness
- 
+-
 -Read More <https://globalriskinstitute.org/publication/federal-budget-2026-navigating-economic-uncertainty-fiscal-pressures-and-productivity-challenges/>
-+Read More <https://globalriskinstitute.org/publication/federal-budget-2026-fiscal-pressures-debt-levels-and-creditworthiness/>
- 
- Macroeconomic Risks, Financial Risks, Geopolitical Risks
- 
+-
+-Macroeconomic Risks, Financial Risks, Geopolitical Risks
+-
 -November 2, 2026
-+November 13, 2026
- 
+-
 -Ontario’s 2026 Fall Economic Statement
-+Federal Budget 2026: Macroeconomic Risks and Uncertainties
- 
+-
 -Read More <https://globalriskinstitute.org/publication/ontarios-2026-fall-economic-statement/>
-+Read More <https://globalriskinstitute.org/publication/federal-budget-2026-macroeconomic-risks-and-uncertainties/>
- 
--Geopolitical Risks, Sustainable Finance, Technology Innovations
-+Macroeconomic Risks, Financial Risks, Geopolitical Risks
- 
--October 27, 2026
-+November 13, 2026
- 
--The Evolving Governance of Defence-Related Finance: Considerations for Canadian Financial Institutions
-+Federal Budget 2026: Enhancing Financial Services Sector Resilience
- 
--Read More <https://globalriskinstitute.org/publication/the-evolving-governance-of-defence-related-finance-considerations-for-canadian-financial-institutions/>
-+Read More <https://globalriskinstitute.org/publication/federal-budget-2026-enhancing-financial-services-sector-resilience/>
- 
--Regulations and Standards, Macroeconomic Risks, Risk Management
-+Cyber Risks, Risk Management, Technology Innovations
- 
--October 26, 2026
-+November 12, 2026
- 
--Regulatory Divergence and Global Fragmentation—Basel and Beyond
-+Quantum Briefing: Quantum Investments and AI Advances Reinforce the Need for Quantum Safe Readiness
- 
--Read More <https://globalriskinstitute.org/publication/regulatory-divergence-and-global-fragmentation-basel-and-beyond/>
-+Read More <https://globalriskinstitute.org/publication/quantum-briefing-quantum-investments-and-ai-advances-reinforce-the-need-for-quantum-safe-readiness/>
- 
--Financial Risks, Regulations and Standards, Technology Innovations
-+Macroeconomic Risks, Financial Risks, Geopolitical Risks
- 
--October 26, 2026
-+November 10, 2026
- 
--Hidden in Plain Sight: The Risk Dynamics of Buy Now Pay Later Loans
-+Federal Budget 2026: Navigating Economic Uncertainty, Fiscal Pressures, and Productivity Challenges
- 
--Read More <https://globalriskinstitute.org/publication/hidden-in-plain-sight-the-risk-dynamics-of-buy-now-pay-later-loans/>
-+Read More <https://globalriskinstitute.org/publication/federal-budget-2026-navigating-economic-uncertainty-fiscal-pressures-and-productivity-challenges/>
- 
--Regulations and Standards, Risk Management, Sustainable Finance
-+Macroeconomic Risks, Financial Risks, Geopolitical Risks
- 
--October 15, 2026
-+November 2, 2026
- 
--OSFI Guidance on Cat Bonds: Implications for the Canadian Financial System
-+Ontario’s 2026 Fall Economic Statement
- 
--Read More <https://globalriskinstitute.org/publication/osfi-guidance-on-cat-bonds-implications-for-the-canadian-financial-system/>
-+Read More <https://globalriskinstitute.org/publication/ontarios-2026-fall-economic-statement/>
